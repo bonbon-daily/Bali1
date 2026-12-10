@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Indonesia | Tour Packages</title>
+  <style>
+    :root {
+      --ink: #20302d;
+      --muted: #65736d;
+      --cream: #fffaf0;
+      --paper: #ffffff;
+      --green: #245b49;
+      --green-light: #e9f2e9;
+      --orange: #e88745;
+      --line: #e9e5da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    header {
+      min-height: 310px;
+      padding: 54px 22px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(110deg, rgba(15, 45, 37, .88), rgba(20, 55, 43, .48)),
+        url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1800&q=85") center 48%/cover;
+    }
+    .hero { max-width: 760px; }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 13px;
+      border: 1px solid rgba(255,255,255,.55);
+      border-radius: 99px;
+      font-size: .78rem;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 16px 0 10px; font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.08; }
+    .hero p { margin: 0 auto; max-width: 610px; color: #f4f4ec; font-size: 1.05rem; }
+    main { width: min(1120px, calc(100% - 36px)); margin: 52px auto 64px; }
+    .intro { text-align: center; margin-bottom: 30px; }
+    .intro h2 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+    .intro p { margin: 0; color: var(--muted); }
+    .tour-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .tour-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 27px 24px 24px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 12px 32px rgba(35, 54, 45, .07);
+    }
+    .tour-card.featured { border: 2px solid var(--orange); transform: translateY(-8px); }
+    .ribbon {
+      position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+      white-space: nowrap; padding: 5px 13px; border-radius: 99px;
+      background: var(--orange); color: white; font-size: .75rem; font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .tour-name { color: var(--green); font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .price { margin: 9px 0 2px; font-size: clamp(2.3rem, 4vw, 3rem); line-height: 1.1; font-weight: 800; }
+    .price-note { color: var(--muted); font-size: .83rem; }
+    .rule { height: 1px; background: var(--line); margin: 21px 0; }
+    .features-title { margin: 0 0 12px; font-size: .95rem; }
+    ul { list-style: none; padding: 0; margin: 0 0 24px; }
+    li { position: relative; padding: 0 0 12px 27px; color: #46564f; font-size: .94rem; }
+    li::before {
+      content: "✓"; position: absolute; left: 0; top: 0;
+      display: grid; place-items: center; width: 18px; height: 18px;
+      border-radius: 50%; background: var(--green-light); color: var(--green);
+      font-size: .75rem; font-weight: 800;
+    }
+    .extra { margin-top: auto; padding: 12px 13px; border-radius: 12px; background: #fff4e9; color: #89512b; font-size: .88rem; }
+    .book {
+      display: block; margin-top: 20px; padding: 12px 16px; border-radius: 10px;
+      text-align: center; text-decoration: none; color: white; background: var(--green);
+      font-weight: 700; transition: background .2s, transform .2s;
+    }
+    .book:hover { background: #173f32; transform: translateY(-2px); }
+    .note { margin: 25px auto 0; max-width: 760px; text-align: center; color: var(--muted); font-size: .82rem; }
+    footer { padding: 23px 16px; text-align: center; background: #203b32; color: #eaf0e8; font-size: .86rem; }
+    @media (max-width: 850px) {
+      .tour-grid { grid-template-columns: 1fr 1fr; }
+      .tour-card.featured { transform: none; }
+    }
+    @media (max-width: 590px) {
+      header { min-height: 270px; padding: 42px 18px; }
+      main { margin-top: 38px; }
+      .tour-grid { grid-template-columns: 1fr; gap: 24px; }
+      .tour-card { padding: 25px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <span class="eyebrow">Explore • Taste • Discover</span>
+      <h1>Discover the Beauty of Indonesia</h1>
+      <p>Choose the tour package that suits you and enjoy three days of unforgettable experiences, local flavours and cultural discoveries.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Choose Your Tour Package</h2>
+      <p>Three days and two nights • Great experiences • Wonderful memories</p>
+    </section>
+
+    <section class="tour-grid" aria-label="Indonesia tour packages">
+      <article class="tour-card">
+        <div class="tour-name">Essential Experience</div>
+        <div class="price">3.000</div>
+        <div class="price-note">Tour package price</div>
+        <div class="rule"></div>
+        <h3 class="features-title">What's included</h3>
+        <ul>
+          <li>3-day, 2-night experience</li>
+          <li>Free souvenirs</li>
+          <li>Local food tasting</li>
+          <li>Explore many temples</li>
+        </ul>
+        <a class="book" href="mailto:info@example.com?subject=Essential%20Indonesia%20Tour">Choose this tour</a>
+      </article>
+
+      <article class="tour-card featured">
+        <span class="ribbon">A little more to enjoy</span>
+        <div class="tour-name">Food Lover Experience</div>
+        <div class="price">5.000</div>
+        <div class="price-note">Tour package price</div>
+        <div class="rule"></div>
+        <h3 class="features-title">Everything in the 3.000 tour, plus</h3>
+        <ul>
+          <li>3-day, 2-night experience</li>
+          <li>Free souvenirs</li>
+          <li>A 10k Indo noodle culinary experience</li>
+          <li>Local food tasting</li>
+          <li>Explore many temples</li>
+        </ul>
+        <a class="book" href="mailto:info@example.com?subject=Food%20Lover%20Indonesia%20Tour">Choose this tour</a>
+      </article>
+
+      <article class="tour-card">
+        <div class="tour-name">Premium Experience</div>
+        <div class="price">6.000</div>
+        <div class="price-note">Tour package price</div>
+        <div class="rule"></div>
+        <h3 class="features-title">Everything in the 5.000 tour, plus</h3>
+        <ul>
+          <li>3-day, 2-night experience</li>
+          <li>Free souvenirs</li>
+          <li>A 15k Indo noodle culinary experience</li>
+          <li>Local food tasting</li>
+          <li>Explore many temples</li>
+          <li>Full cost of a 5-star hotel stay covered</li>
+        </ul>
+        <a class="book" href="mailto:info@example.com?subject=Premium%20Indonesia%20Tour">Choose this tour</a>
+      </article>
+    </section>
+
+    <p class="note">Prices are displayed exactly as provided. Please confirm the currency, availability and tour details with the organiser before booking.</p>
+  </main>
+
+  <footer>Make your next journey unforgettable • Discover Indonesia</footer>
+</body>
+</html>
